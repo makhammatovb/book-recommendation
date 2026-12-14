@@ -1,0 +1,1208 @@
+[
+  {
+    "id": "U001",
+    "name": "Bobur",
+    "favorite_categories": [
+      "Science Fiction",
+      "Self-Help"
+    ],
+    "history": [
+      {
+        "book_id": "B0014",
+        "rating": 4
+      },
+      {
+        "book_id": "B0015",
+        "rating": 5
+      },
+      {
+        "book_id": "B0019",
+        "rating": 5
+      },
+      {
+        "book_id": "B0021",
+        "rating": 4
+      },
+      {
+        "book_id": "B0022",
+        "rating": 5
+      },
+      {
+        "book_id": "B0023",
+        "rating": 4
+      },
+      {
+        "book_id": "B0024",
+        "rating": 4
+      },
+      {
+        "book_id": "B0046",
+        "rating": 4
+      },
+      {
+        "book_id": "B0065",
+        "rating": 4
+      },
+      {
+        "book_id": "B0066",
+        "rating": 4
+      },
+      {
+        "book_id": "B0067",
+        "rating": 4
+      },
+      {
+        "book_id": "B0070",
+        "rating": 4
+      },
+      {
+        "book_id": "B0077",
+        "rating": 5
+      },
+      {
+        "book_id": "B0083",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": "U002",
+    "name": "Aziza",
+    "favorite_categories": [
+      "Science",
+      "Science Fiction"
+    ],
+    "history": [
+      {
+        "book_id": "B0013",
+        "rating": 3
+      },
+      {
+        "book_id": "B0016",
+        "rating": 5
+      },
+      {
+        "book_id": "B0019",
+        "rating": 4
+      },
+      {
+        "book_id": "B0021",
+        "rating": 5
+      },
+      {
+        "book_id": "B0023",
+        "rating": 4
+      },
+      {
+        "book_id": "B0024",
+        "rating": 5
+      },
+      {
+        "book_id": "B0062",
+        "rating": 5
+      },
+      {
+        "book_id": "B0066",
+        "rating": 2
+      },
+      {
+        "book_id": "B0070",
+        "rating": 2
+      },
+      {
+        "book_id": "B0101",
+        "rating": 5
+      },
+      {
+        "book_id": "B0104",
+        "rating": 5
+      },
+      {
+        "book_id": "B0107",
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": "U003",
+    "name": "Jasur",
+    "favorite_categories": [
+      "Classics",
+      "History"
+    ],
+    "history": [
+      {
+        "book_id": "B0011",
+        "rating": 4
+      },
+      {
+        "book_id": "B0054",
+        "rating": 5
+      },
+      {
+        "book_id": "B0055",
+        "rating": 5
+      },
+      {
+        "book_id": "B0056",
+        "rating": 4
+      },
+      {
+        "book_id": "B0058",
+        "rating": 3
+      },
+      {
+        "book_id": "B0067",
+        "rating": 4
+      },
+      {
+        "book_id": "B0087",
+        "rating": 4
+      },
+      {
+        "book_id": "B0093",
+        "rating": 4
+      },
+      {
+        "book_id": "B0095",
+        "rating": 5
+      },
+      {
+        "book_id": "B0096",
+        "rating": 5
+      },
+      {
+        "book_id": "B0113",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "U004",
+    "name": "Madina",
+    "favorite_categories": [
+      "Fantasy",
+      "Self-Help"
+    ],
+    "history": [
+      {
+        "book_id": "B0004",
+        "rating": 1
+      },
+      {
+        "book_id": "B0007",
+        "rating": 5
+      },
+      {
+        "book_id": "B0008",
+        "rating": 5
+      },
+      {
+        "book_id": "B0009",
+        "rating": 5
+      },
+      {
+        "book_id": "B0011",
+        "rating": 5
+      },
+      {
+        "book_id": "B0054",
+        "rating": 3
+      },
+      {
+        "book_id": "B0068",
+        "rating": 4
+      },
+      {
+        "book_id": "B0070",
+        "rating": 5
+      },
+      {
+        "book_id": "B0071",
+        "rating": 4
+      },
+      {
+        "book_id": "B0072",
+        "rating": 5
+      },
+      {
+        "book_id": "B0102",
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": "U005",
+    "name": "Sardor",
+    "favorite_categories": [
+      "Science",
+      "Mystery"
+    ],
+    "history": [
+      {
+        "book_id": "B0027",
+        "rating": 3
+      },
+      {
+        "book_id": "B0036",
+        "rating": 5
+      },
+      {
+        "book_id": "B0098",
+        "rating": 5
+      },
+      {
+        "book_id": "B0102",
+        "rating": 4
+      },
+      {
+        "book_id": "B0105",
+        "rating": 4
+      },
+      {
+        "book_id": "B0106",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "U006",
+    "name": "Nilufar",
+    "favorite_categories": [
+      "Programming",
+      "Science Fiction"
+    ],
+    "history": [
+      {
+        "book_id": "B0008",
+        "rating": 4
+      },
+      {
+        "book_id": "B0017",
+        "rating": 4
+      },
+      {
+        "book_id": "B0018",
+        "rating": 5
+      },
+      {
+        "book_id": "B0019",
+        "rating": 5
+      },
+      {
+        "book_id": "B0021",
+        "rating": 2
+      },
+      {
+        "book_id": "B0088",
+        "rating": 3
+      },
+      {
+        "book_id": "B0112",
+        "rating": 3
+      },
+      {
+        "book_id": "B0113",
+        "rating": 5
+      },
+      {
+        "book_id": "B0115",
+        "rating": 4
+      },
+      {
+        "book_id": "B0117",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": "U007",
+    "name": "Otabek",
+    "favorite_categories": [
+      "Romance",
+      "Science"
+    ],
+    "history": [
+      {
+        "book_id": "B0039",
+        "rating": 5
+      },
+      {
+        "book_id": "B0045",
+        "rating": 4
+      },
+      {
+        "book_id": "B0047",
+        "rating": 5
+      },
+      {
+        "book_id": "B0085",
+        "rating": 2
+      },
+      {
+        "book_id": "B0097",
+        "rating": 4
+      },
+      {
+        "book_id": "B0103",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "U008",
+    "name": "Dilnoza",
+    "favorite_categories": [
+      "Science",
+      "Programming"
+    ],
+    "history": [
+      {
+        "book_id": "B0082",
+        "rating": 2
+      },
+      {
+        "book_id": "B0101",
+        "rating": 2
+      },
+      {
+        "book_id": "B0102",
+        "rating": 4
+      },
+      {
+        "book_id": "B0104",
+        "rating": 3
+      },
+      {
+        "book_id": "B0105",
+        "rating": 3
+      },
+      {
+        "book_id": "B0106",
+        "rating": 3
+      },
+      {
+        "book_id": "B0108",
+        "rating": 5
+      },
+      {
+        "book_id": "B0109",
+        "rating": 5
+      },
+      {
+        "book_id": "B0111",
+        "rating": 5
+      },
+      {
+        "book_id": "B0112",
+        "rating": 4
+      },
+      {
+        "book_id": "B0117",
+        "rating": 4
+      },
+      {
+        "book_id": "B0119",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "U009",
+    "name": "Javohir",
+    "favorite_categories": [
+      "Classics",
+      "Self-Help"
+    ],
+    "history": [
+      {
+        "book_id": "B0003",
+        "rating": 3
+      },
+      {
+        "book_id": "B0009",
+        "rating": 3
+      },
+      {
+        "book_id": "B0046",
+        "rating": 4
+      },
+      {
+        "book_id": "B0050",
+        "rating": 3
+      },
+      {
+        "book_id": "B0051",
+        "rating": 5
+      },
+      {
+        "book_id": "B0058",
+        "rating": 5
+      },
+      {
+        "book_id": "B0060",
+        "rating": 5
+      },
+      {
+        "book_id": "B0065",
+        "rating": 3
+      },
+      {
+        "book_id": "B0066",
+        "rating": 3
+      },
+      {
+        "book_id": "B0067",
+        "rating": 4
+      },
+      {
+        "book_id": "B0083",
+        "rating": 4
+      },
+      {
+        "book_id": "B0090",
+        "rating": 4
+      },
+      {
+        "book_id": "B0104",
+        "rating": 4
+      },
+      {
+        "book_id": "B0113",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": "U010",
+    "name": "Kamola",
+    "favorite_categories": [
+      "Romance",
+      "Science"
+    ],
+    "history": [
+      {
+        "book_id": "B0012",
+        "rating": 4
+      },
+      {
+        "book_id": "B0034",
+        "rating": 4
+      },
+      {
+        "book_id": "B0039",
+        "rating": 3
+      },
+      {
+        "book_id": "B0045",
+        "rating": 1
+      },
+      {
+        "book_id": "B0048",
+        "rating": 3
+      },
+      {
+        "book_id": "B0098",
+        "rating": 4
+      },
+      {
+        "book_id": "B0103",
+        "rating": 4
+      },
+      {
+        "book_id": "B0107",
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": "U011",
+    "name": "Rustam",
+    "favorite_categories": [
+      "Self-Help",
+      "Programming"
+    ],
+    "history": [
+      {
+        "book_id": "B0034",
+        "rating": 2
+      },
+      {
+        "book_id": "B0041",
+        "rating": 2
+      },
+      {
+        "book_id": "B0049",
+        "rating": 2
+      },
+      {
+        "book_id": "B0064",
+        "rating": 5
+      },
+      {
+        "book_id": "B0065",
+        "rating": 4
+      },
+      {
+        "book_id": "B0066",
+        "rating": 5
+      },
+      {
+        "book_id": "B0067",
+        "rating": 4
+      },
+      {
+        "book_id": "B0108",
+        "rating": 4
+      },
+      {
+        "book_id": "B0111",
+        "rating": 4
+      },
+      {
+        "book_id": "B0114",
+        "rating": 4
+      },
+      {
+        "book_id": "B0115",
+        "rating": 3
+      },
+      {
+        "book_id": "B0116",
+        "rating": 5
+      },
+      {
+        "book_id": "B0120",
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": "U012",
+    "name": "Shahzoda",
+    "favorite_categories": [
+      "History",
+      "Self-Help"
+    ],
+    "history": [
+      {
+        "book_id": "B0035",
+        "rating": 3
+      },
+      {
+        "book_id": "B0060",
+        "rating": 2
+      },
+      {
+        "book_id": "B0062",
+        "rating": 4
+      },
+      {
+        "book_id": "B0086",
+        "rating": 3
+      },
+      {
+        "book_id": "B0095",
+        "rating": 3
+      },
+      {
+        "book_id": "B0102",
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": "U013",
+    "name": "Timur",
+    "favorite_categories": [
+      "Mystery",
+      "Classics"
+    ],
+    "history": [
+      {
+        "book_id": "B0006",
+        "rating": 2
+      },
+      {
+        "book_id": "B0026",
+        "rating": 3
+      },
+      {
+        "book_id": "B0032",
+        "rating": 5
+      },
+      {
+        "book_id": "B0050",
+        "rating": 5
+      },
+      {
+        "book_id": "B0052",
+        "rating": 4
+      },
+      {
+        "book_id": "B0053",
+        "rating": 3
+      },
+      {
+        "book_id": "B0054",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": "U014",
+    "name": "Malika",
+    "favorite_categories": [
+      "Science",
+      "Programming"
+    ],
+    "history": [
+      {
+        "book_id": "B0023",
+        "rating": 4
+      },
+      {
+        "book_id": "B0079",
+        "rating": 1
+      },
+      {
+        "book_id": "B0081",
+        "rating": 2
+      },
+      {
+        "book_id": "B0097",
+        "rating": 4
+      },
+      {
+        "book_id": "B0098",
+        "rating": 5
+      },
+      {
+        "book_id": "B0100",
+        "rating": 5
+      },
+      {
+        "book_id": "B0105",
+        "rating": 4
+      },
+      {
+        "book_id": "B0112",
+        "rating": 3
+      },
+      {
+        "book_id": "B0114",
+        "rating": 5
+      },
+      {
+        "book_id": "B0116",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "U015",
+    "name": "Farrux",
+    "favorite_categories": [
+      "Business",
+      "Science"
+    ],
+    "history": [
+      {
+        "book_id": "B0023",
+        "rating": 2
+      },
+      {
+        "book_id": "B0028",
+        "rating": 3
+      },
+      {
+        "book_id": "B0073",
+        "rating": 3
+      },
+      {
+        "book_id": "B0074",
+        "rating": 4
+      },
+      {
+        "book_id": "B0076",
+        "rating": 4
+      },
+      {
+        "book_id": "B0077",
+        "rating": 5
+      },
+      {
+        "book_id": "B0079",
+        "rating": 5
+      },
+      {
+        "book_id": "B0080",
+        "rating": 5
+      },
+      {
+        "book_id": "B0084",
+        "rating": 3
+      },
+      {
+        "book_id": "B0089",
+        "rating": 3
+      },
+      {
+        "book_id": "B0099",
+        "rating": 5
+      },
+      {
+        "book_id": "B0102",
+        "rating": 5
+      },
+      {
+        "book_id": "B0103",
+        "rating": 4
+      },
+      {
+        "book_id": "B0108",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "U016",
+    "name": "Gulnora",
+    "favorite_categories": [
+      "Self-Help",
+      "Romance"
+    ],
+    "history": [
+      {
+        "book_id": "B0041",
+        "rating": 5
+      },
+      {
+        "book_id": "B0042",
+        "rating": 4
+      },
+      {
+        "book_id": "B0044",
+        "rating": 5
+      },
+      {
+        "book_id": "B0045",
+        "rating": 5
+      },
+      {
+        "book_id": "B0046",
+        "rating": 4
+      },
+      {
+        "book_id": "B0062",
+        "rating": 3
+      },
+      {
+        "book_id": "B0067",
+        "rating": 3
+      },
+      {
+        "book_id": "B0069",
+        "rating": 4
+      },
+      {
+        "book_id": "B0072",
+        "rating": 3
+      },
+      {
+        "book_id": "B0083",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": "U017",
+    "name": "Alisher",
+    "favorite_categories": [
+      "Science",
+      "Programming"
+    ],
+    "history": [
+      {
+        "book_id": "B0038",
+        "rating": 1
+      },
+      {
+        "book_id": "B0067",
+        "rating": 2
+      },
+      {
+        "book_id": "B0079",
+        "rating": 3
+      },
+      {
+        "book_id": "B0105",
+        "rating": 5
+      },
+      {
+        "book_id": "B0108",
+        "rating": 5
+      },
+      {
+        "book_id": "B0111",
+        "rating": 3
+      },
+      {
+        "book_id": "B0119",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": "U018",
+    "name": "Sevara",
+    "favorite_categories": [
+      "Self-Help",
+      "Mystery"
+    ],
+    "history": [
+      {
+        "book_id": "B0027",
+        "rating": 4
+      },
+      {
+        "book_id": "B0028",
+        "rating": 4
+      },
+      {
+        "book_id": "B0031",
+        "rating": 3
+      },
+      {
+        "book_id": "B0034",
+        "rating": 4
+      },
+      {
+        "book_id": "B0041",
+        "rating": 2
+      },
+      {
+        "book_id": "B0066",
+        "rating": 5
+      },
+      {
+        "book_id": "B0068",
+        "rating": 3
+      },
+      {
+        "book_id": "B0069",
+        "rating": 3
+      },
+      {
+        "book_id": "B0070",
+        "rating": 4
+      },
+      {
+        "book_id": "B0089",
+        "rating": 2
+      }
+    ]
+  },
+  {
+    "id": "U019",
+    "name": "Bekzod",
+    "favorite_categories": [
+      "Business",
+      "Science Fiction"
+    ],
+    "history": [
+      {
+        "book_id": "B0015",
+        "rating": 5
+      },
+      {
+        "book_id": "B0021",
+        "rating": 5
+      },
+      {
+        "book_id": "B0054",
+        "rating": 3
+      },
+      {
+        "book_id": "B0068",
+        "rating": 2
+      },
+      {
+        "book_id": "B0073",
+        "rating": 4
+      },
+      {
+        "book_id": "B0080",
+        "rating": 4
+      },
+      {
+        "book_id": "B0083",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": "U020",
+    "name": "Zarina",
+    "favorite_categories": [
+      "History",
+      "Fantasy"
+    ],
+    "history": [
+      {
+        "book_id": "B0009",
+        "rating": 3
+      },
+      {
+        "book_id": "B0011",
+        "rating": 5
+      },
+      {
+        "book_id": "B0020",
+        "rating": 4
+      },
+      {
+        "book_id": "B0052",
+        "rating": 3
+      },
+      {
+        "book_id": "B0085",
+        "rating": 4
+      },
+      {
+        "book_id": "B0089",
+        "rating": 4
+      },
+      {
+        "book_id": "B0092",
+        "rating": 5
+      },
+      {
+        "book_id": "B0093",
+        "rating": 5
+      },
+      {
+        "book_id": "B0094",
+        "rating": 5
+      },
+      {
+        "book_id": "B0106",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "U021",
+    "name": "Emma",
+    "favorite_categories": [
+      "Fantasy",
+      "Business"
+    ],
+    "history": [
+      {
+        "book_id": "B0005",
+        "rating": 4
+      },
+      {
+        "book_id": "B0006",
+        "rating": 5
+      },
+      {
+        "book_id": "B0010",
+        "rating": 5
+      },
+      {
+        "book_id": "B0011",
+        "rating": 4
+      },
+      {
+        "book_id": "B0064",
+        "rating": 4
+      },
+      {
+        "book_id": "B0081",
+        "rating": 5
+      },
+      {
+        "book_id": "B0082",
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": "U022",
+    "name": "Liam",
+    "favorite_categories": [
+      "History",
+      "Science Fiction"
+    ],
+    "history": [
+      {
+        "book_id": "B0014",
+        "rating": 4
+      },
+      {
+        "book_id": "B0015",
+        "rating": 4
+      },
+      {
+        "book_id": "B0017",
+        "rating": 4
+      },
+      {
+        "book_id": "B0020",
+        "rating": 5
+      },
+      {
+        "book_id": "B0022",
+        "rating": 4
+      },
+      {
+        "book_id": "B0036",
+        "rating": 3
+      },
+      {
+        "book_id": "B0092",
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "U023",
+    "name": "Sofia",
+    "favorite_categories": [
+      "Fantasy",
+      "Romance"
+    ],
+    "history": [
+      {
+        "book_id": "B0007",
+        "rating": 5
+      },
+      {
+        "book_id": "B0010",
+        "rating": 4
+      },
+      {
+        "book_id": "B0012",
+        "rating": 5
+      },
+      {
+        "book_id": "B0038",
+        "rating": 4
+      },
+      {
+        "book_id": "B0039",
+        "rating": 5
+      },
+      {
+        "book_id": "B0044",
+        "rating": 4
+      },
+      {
+        "book_id": "B0047",
+        "rating": 4
+      },
+      {
+        "book_id": "B0052",
+        "rating": 2
+      },
+      {
+        "book_id": "B0069",
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": "U024",
+    "name": "Daniel",
+    "favorite_categories": [
+      "Fantasy",
+      "Classics"
+    ],
+    "history": [
+      {
+        "book_id": "B0002",
+        "rating": 4
+      },
+      {
+        "book_id": "B0007",
+        "rating": 4
+      },
+      {
+        "book_id": "B0052",
+        "rating": 5
+      },
+      {
+        "book_id": "B0054",
+        "rating": 5
+      },
+      {
+        "book_id": "B0059",
+        "rating": 5
+      },
+      {
+        "book_id": "B0066",
+        "rating": 3
+      }
+    ]
+  },
+  {
+    "id": "U025",
+    "name": "Yasmin",
+    "favorite_categories": [
+      "Mystery",
+      "History"
+    ],
+    "history": [
+      {
+        "book_id": "B0002",
+        "rating": 5
+      },
+      {
+        "book_id": "B0026",
+        "rating": 3
+      },
+      {
+        "book_id": "B0031",
+        "rating": 4
+      },
+      {
+        "book_id": "B0032",
+        "rating": 4
+      },
+      {
+        "book_id": "B0033",
+        "rating": 5
+      },
+      {
+        "book_id": "B0035",
+        "rating": 3
+      },
+      {
+        "book_id": "B0044",
+        "rating": 4
+      },
+      {
+        "book_id": "B0085",
+        "rating": 2
+      },
+      {
+        "book_id": "B0088",
+        "rating": 3
+      },
+      {
+        "book_id": "B0094",
+        "rating": 4
+      },
+      {
+        "book_id": "B0096",
+        "rating": 3
+      },
+      {
+        "book_id": "B0112",
+        "rating": 4
+      }
+    ]
+  }
+]

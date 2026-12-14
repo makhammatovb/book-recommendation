@@ -1,0 +1,842 @@
+[
+  {
+    "id": "B0001",
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "category": "Fantasy",
+    "year": 1937
+  },
+  {
+    "id": "B0002",
+    "title": "The Fellowship of the Ring",
+    "author": "J.R.R. Tolkien",
+    "category": "Fantasy",
+    "year": 1954
+  },
+  {
+    "id": "B0003",
+    "title": "The Two Towers",
+    "author": "J.R.R. Tolkien",
+    "category": "Fantasy",
+    "year": 1954
+  },
+  {
+    "id": "B0004",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "category": "Fantasy",
+    "year": 1997
+  },
+  {
+    "id": "B0005",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "author": "J.K. Rowling",
+    "category": "Fantasy",
+    "year": 1998
+  },
+  {
+    "id": "B0006",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "author": "J.K. Rowling",
+    "category": "Fantasy",
+    "year": 1999
+  },
+  {
+    "id": "B0007",
+    "title": "A Game of Thrones",
+    "author": "George R.R. Martin",
+    "category": "Fantasy",
+    "year": 1996
+  },
+  {
+    "id": "B0008",
+    "title": "The Name of the Wind",
+    "author": "Patrick Rothfuss",
+    "category": "Fantasy",
+    "year": 2007
+  },
+  {
+    "id": "B0009",
+    "title": "Mistborn: The Final Empire",
+    "author": "Brandon Sanderson",
+    "category": "Fantasy",
+    "year": 2006
+  },
+  {
+    "id": "B0010",
+    "title": "The Way of Kings",
+    "author": "Brandon Sanderson",
+    "category": "Fantasy",
+    "year": 2010
+  },
+  {
+    "id": "B0011",
+    "title": "The Lion, the Witch and the Wardrobe",
+    "author": "C.S. Lewis",
+    "category": "Fantasy",
+    "year": 1950
+  },
+  {
+    "id": "B0012",
+    "title": "A Wizard of Earthsea",
+    "author": "Ursula K. Le Guin",
+    "category": "Fantasy",
+    "year": 1968
+  },
+  {
+    "id": "B0013",
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "category": "Science Fiction",
+    "year": 1965
+  },
+  {
+    "id": "B0014",
+    "title": "Foundation",
+    "author": "Isaac Asimov",
+    "category": "Science Fiction",
+    "year": 1951
+  },
+  {
+    "id": "B0015",
+    "title": "I, Robot",
+    "author": "Isaac Asimov",
+    "category": "Science Fiction",
+    "year": 1950
+  },
+  {
+    "id": "B0016",
+    "title": "Neuromancer",
+    "author": "William Gibson",
+    "category": "Science Fiction",
+    "year": 1984
+  },
+  {
+    "id": "B0017",
+    "title": "The Martian",
+    "author": "Andy Weir",
+    "category": "Science Fiction",
+    "year": 2011
+  },
+  {
+    "id": "B0018",
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "category": "Science Fiction",
+    "year": 2021
+  },
+  {
+    "id": "B0019",
+    "title": "Ender's Game",
+    "author": "Orson Scott Card",
+    "category": "Science Fiction",
+    "year": 1985
+  },
+  {
+    "id": "B0020",
+    "title": "The Left Hand of Darkness",
+    "author": "Ursula K. Le Guin",
+    "category": "Science Fiction",
+    "year": 1969
+  },
+  {
+    "id": "B0021",
+    "title": "The Three-Body Problem",
+    "author": "Liu Cixin",
+    "category": "Science Fiction",
+    "year": 2008
+  },
+  {
+    "id": "B0022",
+    "title": "Hyperion",
+    "author": "Dan Simmons",
+    "category": "Science Fiction",
+    "year": 1989
+  },
+  {
+    "id": "B0023",
+    "title": "Snow Crash",
+    "author": "Neal Stephenson",
+    "category": "Science Fiction",
+    "year": 1992
+  },
+  {
+    "id": "B0024",
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "author": "Douglas Adams",
+    "category": "Science Fiction",
+    "year": 1979
+  },
+  {
+    "id": "B0025",
+    "title": "Murder on the Orient Express",
+    "author": "Agatha Christie",
+    "category": "Mystery",
+    "year": 1934
+  },
+  {
+    "id": "B0026",
+    "title": "And Then There Were None",
+    "author": "Agatha Christie",
+    "category": "Mystery",
+    "year": 1939
+  },
+  {
+    "id": "B0027",
+    "title": "The Murder of Roger Ackroyd",
+    "author": "Agatha Christie",
+    "category": "Mystery",
+    "year": 1926
+  },
+  {
+    "id": "B0028",
+    "title": "The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "category": "Mystery",
+    "year": 1902
+  },
+  {
+    "id": "B0029",
+    "title": "A Study in Scarlet",
+    "author": "Arthur Conan Doyle",
+    "category": "Mystery",
+    "year": 1887
+  },
+  {
+    "id": "B0030",
+    "title": "Gone Girl",
+    "author": "Gillian Flynn",
+    "category": "Mystery",
+    "year": 2012
+  },
+  {
+    "id": "B0031",
+    "title": "The Girl with the Dragon Tattoo",
+    "author": "Stieg Larsson",
+    "category": "Mystery",
+    "year": 2005
+  },
+  {
+    "id": "B0032",
+    "title": "The Da Vinci Code",
+    "author": "Dan Brown",
+    "category": "Mystery",
+    "year": 2003
+  },
+  {
+    "id": "B0033",
+    "title": "Angels and Demons",
+    "author": "Dan Brown",
+    "category": "Mystery",
+    "year": 2000
+  },
+  {
+    "id": "B0034",
+    "title": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "category": "Mystery",
+    "year": 2019
+  },
+  {
+    "id": "B0035",
+    "title": "Big Little Lies",
+    "author": "Liane Moriarty",
+    "category": "Mystery",
+    "year": 2014
+  },
+  {
+    "id": "B0036",
+    "title": "The Big Sleep",
+    "author": "Raymond Chandler",
+    "category": "Mystery",
+    "year": 1939
+  },
+  {
+    "id": "B0037",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "category": "Romance",
+    "year": 1813
+  },
+  {
+    "id": "B0038",
+    "title": "Sense and Sensibility",
+    "author": "Jane Austen",
+    "category": "Romance",
+    "year": 1811
+  },
+  {
+    "id": "B0039",
+    "title": "Emma",
+    "author": "Jane Austen",
+    "category": "Romance",
+    "year": 1815
+  },
+  {
+    "id": "B0040",
+    "title": "Jane Eyre",
+    "author": "Charlotte Bronte",
+    "category": "Romance",
+    "year": 1847
+  },
+  {
+    "id": "B0041",
+    "title": "Wuthering Heights",
+    "author": "Emily Bronte",
+    "category": "Romance",
+    "year": 1847
+  },
+  {
+    "id": "B0042",
+    "title": "The Notebook",
+    "author": "Nicholas Sparks",
+    "category": "Romance",
+    "year": 1996
+  },
+  {
+    "id": "B0043",
+    "title": "Me Before You",
+    "author": "Jojo Moyes",
+    "category": "Romance",
+    "year": 2012
+  },
+  {
+    "id": "B0044",
+    "title": "Outlander",
+    "author": "Diana Gabaldon",
+    "category": "Romance",
+    "year": 1991
+  },
+  {
+    "id": "B0045",
+    "title": "The Fault in Our Stars",
+    "author": "John Green",
+    "category": "Romance",
+    "year": 2012
+  },
+  {
+    "id": "B0046",
+    "title": "Normal People",
+    "author": "Sally Rooney",
+    "category": "Romance",
+    "year": 2018
+  },
+  {
+    "id": "B0047",
+    "title": "It Ends with Us",
+    "author": "Colleen Hoover",
+    "category": "Romance",
+    "year": 2016
+  },
+  {
+    "id": "B0048",
+    "title": "The Time Traveler's Wife",
+    "author": "Audrey Niffenegger",
+    "category": "Romance",
+    "year": 2003
+  },
+  {
+    "id": "B0049",
+    "title": "1984",
+    "author": "George Orwell",
+    "category": "Classics",
+    "year": 1949
+  },
+  {
+    "id": "B0050",
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "category": "Classics",
+    "year": 1945
+  },
+  {
+    "id": "B0051",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "category": "Classics",
+    "year": 1960
+  },
+  {
+    "id": "B0052",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "category": "Classics",
+    "year": 1925
+  },
+  {
+    "id": "B0053",
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "category": "Classics",
+    "year": 1866
+  },
+  {
+    "id": "B0054",
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "category": "Classics",
+    "year": 1880
+  },
+  {
+    "id": "B0055",
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "category": "Classics",
+    "year": 1869
+  },
+  {
+    "id": "B0056",
+    "title": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "category": "Classics",
+    "year": 1878
+  },
+  {
+    "id": "B0057",
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "category": "Classics",
+    "year": 1851
+  },
+  {
+    "id": "B0058",
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "category": "Classics",
+    "year": 1951
+  },
+  {
+    "id": "B0059",
+    "title": "One Hundred Years of Solitude",
+    "author": "Gabriel Garcia Marquez",
+    "category": "Classics",
+    "year": 1967
+  },
+  {
+    "id": "B0060",
+    "title": "Don Quixote",
+    "author": "Miguel de Cervantes",
+    "category": "Classics",
+    "year": 1605
+  },
+  {
+    "id": "B0061",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "category": "Self-Help",
+    "year": 2018
+  },
+  {
+    "id": "B0062",
+    "title": "The 7 Habits of Highly Effective People",
+    "author": "Stephen R. Covey",
+    "category": "Self-Help",
+    "year": 1989
+  },
+  {
+    "id": "B0063",
+    "title": "How to Win Friends and Influence People",
+    "author": "Dale Carnegie",
+    "category": "Self-Help",
+    "year": 1936
+  },
+  {
+    "id": "B0064",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "category": "Self-Help",
+    "year": 2011
+  },
+  {
+    "id": "B0065",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "category": "Self-Help",
+    "year": 2016
+  },
+  {
+    "id": "B0066",
+    "title": "Digital Minimalism",
+    "author": "Cal Newport",
+    "category": "Self-Help",
+    "year": 2019
+  },
+  {
+    "id": "B0067",
+    "title": "The Power of Habit",
+    "author": "Charles Duhigg",
+    "category": "Self-Help",
+    "year": 2012
+  },
+  {
+    "id": "B0068",
+    "title": "Mindset",
+    "author": "Carol S. Dweck",
+    "category": "Self-Help",
+    "year": 2006
+  },
+  {
+    "id": "B0069",
+    "title": "Man's Search for Meaning",
+    "author": "Viktor E. Frankl",
+    "category": "Self-Help",
+    "year": 1946
+  },
+  {
+    "id": "B0070",
+    "title": "The Subtle Art of Not Giving a F*ck",
+    "author": "Mark Manson",
+    "category": "Self-Help",
+    "year": 2016
+  },
+  {
+    "id": "B0071",
+    "title": "Grit",
+    "author": "Angela Duckworth",
+    "category": "Self-Help",
+    "year": 2016
+  },
+  {
+    "id": "B0072",
+    "title": "Can't Hurt Me",
+    "author": "David Goggins",
+    "category": "Self-Help",
+    "year": 2018
+  },
+  {
+    "id": "B0073",
+    "title": "Zero to One",
+    "author": "Peter Thiel",
+    "category": "Business",
+    "year": 2014
+  },
+  {
+    "id": "B0074",
+    "title": "The Lean Startup",
+    "author": "Eric Ries",
+    "category": "Business",
+    "year": 2011
+  },
+  {
+    "id": "B0075",
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "category": "Business",
+    "year": 2001
+  },
+  {
+    "id": "B0076",
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert T. Kiyosaki",
+    "category": "Business",
+    "year": 1997
+  },
+  {
+    "id": "B0077",
+    "title": "The Intelligent Investor",
+    "author": "Benjamin Graham",
+    "category": "Business",
+    "year": 1949
+  },
+  {
+    "id": "B0078",
+    "title": "The Hard Thing About Hard Things",
+    "author": "Ben Horowitz",
+    "category": "Business",
+    "year": 2014
+  },
+  {
+    "id": "B0079",
+    "title": "Shoe Dog",
+    "author": "Phil Knight",
+    "category": "Business",
+    "year": 2016
+  },
+  {
+    "id": "B0080",
+    "title": "The Innovator's Dilemma",
+    "author": "Clayton M. Christensen",
+    "category": "Business",
+    "year": 1997
+  },
+  {
+    "id": "B0081",
+    "title": "Built to Last",
+    "author": "Jim Collins",
+    "category": "Business",
+    "year": 1994
+  },
+  {
+    "id": "B0082",
+    "title": "Start with Why",
+    "author": "Simon Sinek",
+    "category": "Business",
+    "year": 2009
+  },
+  {
+    "id": "B0083",
+    "title": "Leaders Eat Last",
+    "author": "Simon Sinek",
+    "category": "Business",
+    "year": 2014
+  },
+  {
+    "id": "B0084",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "category": "Business",
+    "year": 2020
+  },
+  {
+    "id": "B0085",
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "category": "History",
+    "year": 2011
+  },
+  {
+    "id": "B0086",
+    "title": "Homo Deus",
+    "author": "Yuval Noah Harari",
+    "category": "History",
+    "year": 2015
+  },
+  {
+    "id": "B0087",
+    "title": "Guns, Germs, and Steel",
+    "author": "Jared Diamond",
+    "category": "History",
+    "year": 1997
+  },
+  {
+    "id": "B0088",
+    "title": "The Silk Roads",
+    "author": "Peter Frankopan",
+    "category": "History",
+    "year": 2015
+  },
+  {
+    "id": "B0089",
+    "title": "Lost Enlightenment",
+    "author": "S. Frederick Starr",
+    "category": "History",
+    "year": 2013
+  },
+  {
+    "id": "B0090",
+    "title": "Genghis Khan and the Making of the Modern World",
+    "author": "Jack Weatherford",
+    "category": "History",
+    "year": 2004
+  },
+  {
+    "id": "B0091",
+    "title": "The Diary of a Young Girl",
+    "author": "Anne Frank",
+    "category": "History",
+    "year": 1947
+  },
+  {
+    "id": "B0092",
+    "title": "The Guns of August",
+    "author": "Barbara W. Tuchman",
+    "category": "History",
+    "year": 1962
+  },
+  {
+    "id": "B0093",
+    "title": "SPQR",
+    "author": "Mary Beard",
+    "category": "History",
+    "year": 2015
+  },
+  {
+    "id": "B0094",
+    "title": "The Rise and Fall of the Third Reich",
+    "author": "William L. Shirer",
+    "category": "History",
+    "year": 1960
+  },
+  {
+    "id": "B0095",
+    "title": "Team of Rivals",
+    "author": "Doris Kearns Goodwin",
+    "category": "History",
+    "year": 2005
+  },
+  {
+    "id": "B0096",
+    "title": "The Great Game",
+    "author": "Peter Hopkirk",
+    "category": "History",
+    "year": 1990
+  },
+  {
+    "id": "B0097",
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "category": "Science",
+    "year": 1988
+  },
+  {
+    "id": "B0098",
+    "title": "The Universe in a Nutshell",
+    "author": "Stephen Hawking",
+    "category": "Science",
+    "year": 2001
+  },
+  {
+    "id": "B0099",
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "category": "Science",
+    "year": 1980
+  },
+  {
+    "id": "B0100",
+    "title": "Pale Blue Dot",
+    "author": "Carl Sagan",
+    "category": "Science",
+    "year": 1994
+  },
+  {
+    "id": "B0101",
+    "title": "The Selfish Gene",
+    "author": "Richard Dawkins",
+    "category": "Science",
+    "year": 1976
+  },
+  {
+    "id": "B0102",
+    "title": "The Gene",
+    "author": "Siddhartha Mukherjee",
+    "category": "Science",
+    "year": 2016
+  },
+  {
+    "id": "B0103",
+    "title": "The Emperor of All Maladies",
+    "author": "Siddhartha Mukherjee",
+    "category": "Science",
+    "year": 2010
+  },
+  {
+    "id": "B0104",
+    "title": "Astrophysics for People in a Hurry",
+    "author": "Neil deGrasse Tyson",
+    "category": "Science",
+    "year": 2017
+  },
+  {
+    "id": "B0105",
+    "title": "The Elegant Universe",
+    "author": "Brian Greene",
+    "category": "Science",
+    "year": 1999
+  },
+  {
+    "id": "B0106",
+    "title": "Silent Spring",
+    "author": "Rachel Carson",
+    "category": "Science",
+    "year": 1962
+  },
+  {
+    "id": "B0107",
+    "title": "Seven Brief Lessons on Physics",
+    "author": "Carlo Rovelli",
+    "category": "Science",
+    "year": 2014
+  },
+  {
+    "id": "B0108",
+    "title": "The Immortal Life of Henrietta Lacks",
+    "author": "Rebecca Skloot",
+    "category": "Science",
+    "year": 2010
+  },
+  {
+    "id": "B0109",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "category": "Programming",
+    "year": 2008
+  },
+  {
+    "id": "B0110",
+    "title": "Clean Architecture",
+    "author": "Robert C. Martin",
+    "category": "Programming",
+    "year": 2017
+  },
+  {
+    "id": "B0111",
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "category": "Programming",
+    "year": 1999
+  },
+  {
+    "id": "B0112",
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen",
+    "category": "Programming",
+    "year": 1990
+  },
+  {
+    "id": "B0113",
+    "title": "Grokking Algorithms",
+    "author": "Aditya Bhargava",
+    "category": "Programming",
+    "year": 2016
+  },
+  {
+    "id": "B0114",
+    "title": "Design Patterns",
+    "author": "Erich Gamma",
+    "category": "Programming",
+    "year": 1994
+  },
+  {
+    "id": "B0115",
+    "title": "Refactoring",
+    "author": "Martin Fowler",
+    "category": "Programming",
+    "year": 1999
+  },
+  {
+    "id": "B0116",
+    "title": "Code Complete",
+    "author": "Steve McConnell",
+    "category": "Programming",
+    "year": 1993
+  },
+  {
+    "id": "B0117",
+    "title": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "category": "Programming",
+    "year": 2017
+  },
+  {
+    "id": "B0118",
+    "title": "Fluent Python",
+    "author": "Luciano Ramalho",
+    "category": "Programming",
+    "year": 2015
+  },
+  {
+    "id": "B0119",
+    "title": "Cracking the Coding Interview",
+    "author": "Gayle Laakmann McDowell",
+    "category": "Programming",
+    "year": 2008
+  },
+  {
+    "id": "B0120",
+    "title": "Structure and Interpretation of Computer Programs",
+    "author": "Harold Abelson",
+    "category": "Programming",
+    "year": 1985
+  }
+]
